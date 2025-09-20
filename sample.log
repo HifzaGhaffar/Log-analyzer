@@ -1,0 +1,5 @@
+Sep 20 10:01:22 server sshd[1001]: Failed password for root from 192.168.1.10 port 22 ssh2
+Sep 20 10:01:25 server sshd[1002]: Failed password for admin from 192.168.1.11 port 22 ssh2
+Sep 20 10:05:00 server app[200]: ERROR - Database connection timeout
+Sep 20 10:06:00 server app[201]: WARNING - Disk usage 90%
+
